@@ -30,6 +30,8 @@ Catching OutOfMemoryException when reading from or writing to assets
 Godel disable with reason READ_ASSET_FAILED added
 GlobalLayoutListener exception fix
 
+----------------------- 
+
 ## v0.6.23.3
 
 Fixing fatal null pointer exception
