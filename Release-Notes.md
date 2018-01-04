@@ -12,8 +12,6 @@ This wiki contains brief note on the releases, which may not be included in the 
 * [v0.6.21](#v0621)
 * [v0.6.20](#v0620)
 
------------------------ 
-
 ## v0.6.24
 
 Removed v1 assets(acs, config, uber and dropout js files)
@@ -29,8 +27,6 @@ Adding new logic for waiting dialog dismissal
 Catching OutOfMemoryException when reading from or writing to assets 
 Godel disable with reason READ_ASSET_FAILED added
 GlobalLayoutListener exception fix
-
------------------------ 
 
 ## v0.6.23.3
 
