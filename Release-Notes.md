@@ -61,10 +61,6 @@ Logging can_store_customer_id
 Adding try catch while extracting value from config
 Using PermissionChecker for Android version >= M and PackageManager for android version < M for checking if the permission is present and granted.
 
-# abc
-
-asdfasdf
-
 # v0.6.23
 
 Html5 offline caching enabled.
@@ -77,7 +73,7 @@ Reload Dialog performance enhancement.
 If file is corrupted, in next session new file shall be downloaded.
 Displays a cumulative "urls_excluded" log instead of separate logs for each url
 
-# v0.6.22
+## v0.6.22
 
 Storing the customer id only for devices api >= 18 and having a screen lock.
 Adding RSA algorithm to encrypt the customer id before storing to storage.
