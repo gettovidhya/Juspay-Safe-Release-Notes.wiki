@@ -14,24 +14,16 @@ This wiki contains brief note on the releases, which may not be included in the 
 
 ## v0.6.24
 
-+ Removed v1 assets(acs, config, uber and dropout js files)
-+ Adding SSL certificate for Geotrust
-+ Javascript Insertion support added for api versions 19 and above
++ Updating certificates for SSL issue on webview 53, 54
++ Javascript API updates on Android version 19 and above
 + Enhanced performance of Reload Dialog 
-+ Adding empty string check for sslWhiteListDomainRegex
-+ Adding namespace for local asset files(file_name-0.6rc9-0.6.24-1.jsa)
-+ Adding minimal logs(client_id, order_id, txn_id, session_id) at session start
-+ Adding log lines for Activity based integration and Express checkout integration 
-+ Fixed the “Remotes not downloading" issue
-+ Adding new logic for waiting dialog dismissal
-+ Catching OutOfMemoryException when reading from or writing to assets 
-+ Godel disable with reason READ_ASSET_FAILED added
-+ GlobalLayoutListener exception fix
++ Smart Waiting Dialog Dismissal
++ Overall stability enhancements
 
 ## v0.6.23.3
 
-+ Fixing fatal null pointer exception
-+ BackPress dialog issue during network failures fixed
++ Fatal exception fixed
++ Bug fixes
 
 ## v0.6.23.2
 
@@ -39,28 +31,23 @@ This wiki contains brief note on the releases, which may not be included in the 
 
 ## v0.6.23.1
 
-+ Logging can_store_customer_id
-+ Adding try catch while extracting value from config
-+ Using PermissionChecker for Android version >= M and PackageManager for android version < M for checking if the permission is present and granted.
++ Stability enhancements
 
 ## v0.6.23
 
-+ Html5 offline caching enabled.
-+ Logging Device identifiers: Android Id and MAC address will be logged in all sessions. Device Id will be logged if the phone has READ_PHONE_STATE permission. If the permission is not present and the corresponding Device Id is found in shared preferences, it will be logged. Else, Device Id will be empty. 
-+ SetNumberOfExtraParameterAllowed control transferred to config.
-+ Missing of log numbers 76,152 issue resolved.
-+ Otp rule case made insensitive for Group 1.
-+ Track event added with event value "sms_permissions_present".
-+ Reload Dialog performance enhancement.
-+ If file is corrupted, in next session new file shall be downloaded.
-+ Displays a cumulative "urls_excluded" log instead of separate logs for each url
++ Html5 offline caching enabled
++ No longer asking READ_PHONE_STATE permission on Android 23 and above. Reusing the permission if already granted to the merchant app.
++ Minor issues in logging resolved
++ Otp Detection logic update
++ Reload Dialog performance enhancement
++ Bug fixes
 
 ## v0.6.22
 
 + Storing the customer id only for devices api >= 18 and having a screen lock.
 + Adding RSA algorithm to encrypt the customer id before storing to storage.
 + Using v1-certificates verification logic for JuspayTrustManager.
-+ Fixed the "remotes file downloading at every alternate session" bug
++ Bug fixes
 
 ## v0.6.21.1
 
