@@ -61,7 +61,11 @@ Logging can_store_customer_id
 Adding try catch while extracting value from config
 Using PermissionChecker for Android version >= M and PackageManager for android version < M for checking if the permission is present and granted.
 
-# [](#abc) v0.6.23
+# abc
+
+asdfasdf
+
+# v0.6.23
 
 Html5 offline caching enabled.
 Logging Device identifiers: Android Id and MAC address will be logged in all sessions. Device Id will be logged if the phone has READ_PHONE_STATE permission. If the permission is not present and the corresponding Device Id is found in shared preferences, it will be logged. Else, Device Id will be empty. 
