@@ -7,7 +7,7 @@ This wiki contains brief note on the releases, which may not be included in the 
 * [v0.6.23.2]
 * [v0.6.23.1]
 * [v0.6.23]
-* [v0.6.22](#abc)
+* [v0.6.22](#v0.6.22)
 * [v0.6.21.1]
 * [v0.6.21]
 * [v0.6.20]
