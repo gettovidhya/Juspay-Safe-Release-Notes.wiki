@@ -14,8 +14,8 @@ This wiki contains brief note on the releases, which may not be included in the 
 
 ## v0.6.24
 
-Removed v1 assets(acs, config, uber and dropout js files)
-Adding SSL certificate for Geotrust
++ Removed v1 assets(acs, config, uber and dropout js files)
++ Adding SSL certificate for Geotrust
 Javascript Insertion support added for api versions 19 and above
 Enhanced performance of Reload Dialog 
 Adding empty string check for sslWhiteListDomainRegex
