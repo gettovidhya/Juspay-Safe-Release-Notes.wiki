@@ -2,31 +2,15 @@
 
 This wiki contains brief note on the releases, which may not be included in the integration docs. It also contains change information, on what bugs have been fixed, and what features have been added in the current version.
 
-* [v0.6.24]
-* [v0.6.23.3]
-* [v0.6.23.2]
-* [v0.6.23.1]
-* [v0.6.23]
+* [v0.6.24](#v0624)
+* [v0.6.23.3](#v06233)
+* [v0.6.23.2](#v06232)
+* [v0.6.23.1](#v06231)
+* [v0.6.23](#v0623)
 * [v0.6.22](#v0622)
-* [v0.6.21.1]
-* [v0.6.21]
-* [v0.6.20]
-
-# v0.6.24
-
-Removed v1 assets(acs, config, uber and dropout js files)
-Adding SSL certificate for Geotrust
-Javascript Insertion support added for api versions 19 and above
-Enhanced performance of Reload Dialog 
-Adding empty string check for sslWhiteListDomainRegex
-Adding namespace for local asset files(file_name-0.6rc9-0.6.24-1.jsa)
-Adding minimal logs(client_id, order_id, txn_id, session_id) at session start
-Adding log lines for Activity based integration and Express checkout integration 
-Fixed the “Remotes not downloading" issue
-Adding new logic for waiting dialog dismissal
-Catching OutOfMemoryException when reading from or writing to assets 
-Godel disable with reason READ_ASSET_FAILED added
-GlobalLayoutListener exception fix
+* [v0.6.21.1](#v06211)
+* [v0.6.21](#v0621)
+* [v0.6.20](#v0620)
 
 ----------------------- 
 
@@ -61,7 +45,7 @@ Logging can_store_customer_id
 Adding try catch while extracting value from config
 Using PermissionChecker for Android version >= M and PackageManager for android version < M for checking if the permission is present and granted.
 
-# v0.6.23
+## v0.6.23
 
 Html5 offline caching enabled.
 Logging Device identifiers: Android Id and MAC address will be logged in all sessions. Device Id will be logged if the phone has READ_PHONE_STATE permission. If the permission is not present and the corresponding Device Id is found in shared preferences, it will be logged. Else, Device Id will be empty. 
